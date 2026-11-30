@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T06:19:39Z",
+ "generated": "2026-11-30T06:18:06Z",
  "latest": {
   "pravo-samara|russia/samara/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1645,
     "source_in_scope": 1645
    },
-   "check_id": "ru-pravo-samara-20261129T055638Z",
+   "check_id": "ru-pravo-samara-20261130T055449Z",
    "commits": null,
    "corpus": "russia/samara/acts",
    "error": null,
-   "finished": "2026-11-29T05:57:43Z",
+   "finished": "2026-11-30T05:55:48Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region63: 1645 law-type documents listed (every page read); 1645 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1645 law-type documents in block region63; newest published 2026-11-25",
    "source": "pravo-samara",
-   "started": "2026-11-29T05:56:38Z",
+   "started": "2026-11-30T05:54:49Z",
    "unexplained": 0,
    "update": {
     "parts": []
