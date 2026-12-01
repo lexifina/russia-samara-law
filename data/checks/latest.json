@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:18:06Z",
+ "generated": "2026-12-01T06:33:48Z",
  "latest": {
   "pravo-samara|russia/samara/acts": {
    "attempt": 1,
@@ -12,26 +12,40 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1645,
+    "checked": 1654,
     "current": 1645,
     "gone": 0,
     "held": 1645,
     "newest_in_repo": "2026-11-25",
-    "pending": 0,
+    "pending": 9,
     "repo": 1645,
-    "source_in_scope": 1645
+    "source_in_scope": 1654
    },
-   "check_id": "ru-pravo-samara-20261130T055449Z",
-   "commits": null,
+   "check_id": "ru-pravo-samara-20261201T060703Z",
+   "commits": {
+    "count": 2,
+    "from": "8576722e8b9ea9eb950cb1832471a88b51b9f691",
+    "to": "945a2905ea7b4bbf2c17a0b83be48f364245e836"
+   },
    "corpus": "russia/samara/acts",
    "error": null,
-   "finished": "2026-11-30T05:55:48Z",
+   "finished": "2026-12-01T06:08:20Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region63: 1645 law-type documents listed (every page read); 1645 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region63: 1654 law-type documents listed (every page read); 1645 held here; 9 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "6300202611300001",
+     "6300202611300002",
+     "6300202611300003",
+     "6300202611300004",
+     "6300202611300005",
+     "6300202611300006",
+     "6300202611300007",
+     "6300202611300008",
+     "6300202611300009"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +53,36 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "6300202611300001",
+     "6300202611300002",
+     "6300202611300003",
+     "6300202611300004",
+     "6300202611300005",
+     "6300202611300006",
+     "6300202611300007",
+     "6300202611300008",
+     "6300202611300009"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1645 law-type documents in block region63; newest published 2026-11-25",
+   "snapshot": "1654 law-type documents in block region63; newest published 2026-11-30",
    "source": "pravo-samara",
-   "started": "2026-11-30T05:54:49Z",
+   "started": "2026-12-01T06:07:03Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261201-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +91,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 13,
-    "versions_checked": 488,
+    "versions_checked": 489,
     "versions_differ": 0
    }
   }
