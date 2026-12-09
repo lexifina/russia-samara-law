@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:21:43Z",
+ "generated": "2026-12-09T16:12:27Z",
  "latest": {
   "pravo-samara|russia/samara/acts": {
    "attempt": 1,
@@ -12,26 +12,34 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1655,
+    "checked": 1658,
     "current": 1655,
     "gone": 0,
     "held": 1655,
     "newest_in_repo": "2026-12-01",
-    "pending": 0,
+    "pending": 3,
     "repo": 1655,
-    "source_in_scope": 1655
+    "source_in_scope": 1658
    },
-   "check_id": "ru-pravo-samara-20261208T055948Z",
-   "commits": null,
+   "check_id": "ru-pravo-samara-20261209T155155Z",
+   "commits": {
+    "count": 3,
+    "from": "c2c007518be3fdce40cbed9fad18a9c62a7f59e4",
+    "to": "60a9d68f8767080ea075c4f5d537f3b2a08138de"
+   },
    "corpus": "russia/samara/acts",
    "error": null,
-   "finished": "2026-12-08T06:00:30Z",
+   "finished": "2026-12-09T15:52:57Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region63: 1655 law-type documents listed (every page read); 1655 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region63: 1658 law-type documents listed (every page read); 1655 held here; 3 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "6300202612080008",
+     "6300202612090008",
+     "6300202612090009"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +47,30 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "6300202612080008",
+     "6300202612090008",
+     "6300202612090009"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1655 law-type documents in block region63; newest published 2026-12-01",
+   "snapshot": "1658 law-type documents in block region63; newest published 2026-12-09",
    "source": "pravo-samara",
-   "started": "2026-12-08T05:59:48Z",
+   "started": "2026-12-09T15:51:55Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 2,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261209-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +79,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 13,
-    "versions_checked": 490,
+    "versions_checked": 492,
     "versions_differ": 0
    }
   }
