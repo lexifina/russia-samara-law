@@ -1,6 +1,6 @@
 # Samara Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 43 versions, from 2026-01-16 (latest in force: 2026-12-01) · <http://publication.pravo.gov.ru/documents/block/region63>
+Законы 2026 · 45 versions, from 2026-01-16 (latest in force: 2026-12-09) · <http://publication.pravo.gov.ru/documents/block/region63>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -29,6 +29,9 @@
 | Закон № 119-ГД | [119-gd.md](119-gd.md) | 1 | 2026-11-30 |
 | Закон № 12-ГД | [12-gd.md](12-gd.md) | 1 | 2026-01-28 |
 | Закон № 120-ГД | [120-gd.md](120-gd.md) | 1 | 2026-12-01 |
+| Закон № 121-ГД | [121-gd.md](121-gd.md) | 1 | 2026-12-08 |
+| Закон № 122-ГД | [122-gd.md](122-gd.md) | 1 | 2026-12-09 |
+| Закон № 123-ГД | [123-gd.md](123-gd.md) | 1 | 2026-12-09 |
 | Закон № 13-ГД | [13-gd.md](13-gd.md) | 1 | 2026-01-28 |
 | Закон № 14-ГД | [14-gd.md](14-gd.md) | 1 | 2026-02-11 |
 | Закон № 15-ГД | [15-gd.md](15-gd.md) | 1 | 2026-02-11 |
