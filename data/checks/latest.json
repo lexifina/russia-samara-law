@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:12:27Z",
+ "generated": "2026-12-10T01:08:17Z",
  "latest": {
   "pravo-samara|russia/samara/acts": {
    "attempt": 1,
@@ -13,33 +13,25 @@
    },
    "census": {
     "checked": 1658,
-    "current": 1655,
+    "current": 1658,
     "gone": 0,
-    "held": 1655,
-    "newest_in_repo": "2026-12-01",
-    "pending": 3,
-    "repo": 1655,
+    "held": 1658,
+    "newest_in_repo": "2026-12-09",
+    "pending": 0,
+    "repo": 1658,
     "source_in_scope": 1658
    },
-   "check_id": "ru-pravo-samara-20261209T155155Z",
-   "commits": {
-    "count": 3,
-    "from": "c2c007518be3fdce40cbed9fad18a9c62a7f59e4",
-    "to": "60a9d68f8767080ea075c4f5d537f3b2a08138de"
-   },
+   "check_id": "ru-pravo-samara-20261210T004400Z",
+   "commits": null,
    "corpus": "russia/samara/acts",
    "error": null,
-   "finished": "2026-12-09T15:52:57Z",
+   "finished": "2026-12-10T00:44:57Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region63: 1658 law-type documents listed (every page read); 1655 held here; 3 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region63: 1658 law-type documents listed (every page read); 1658 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "6300202612080008",
-     "6300202612090008",
-     "6300202612090009"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -47,30 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "6300202612080008",
-     "6300202612090008",
-     "6300202612090009"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1658 law-type documents in block region63; newest published 2026-12-09",
    "source": "pravo-samara",
-   "started": "2026-12-09T15:51:55Z",
+   "started": "2026-12-10T00:44:00Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 2,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261209-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
