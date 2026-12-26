@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Samara Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:06 UTC, Samara Oblast: Official Internet Portal of Legal Information (region63): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:10 UTC, Samara Oblast: Official Internet Portal of Legal Information (region63): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:10](checks/2026-12.md#ru-pravo-samara-20261226t211049z) | pravo-samara | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:06](checks/2026-12.md#ru-pravo-samara-20261223t080619z) | pravo-samara | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:12](checks/2026-12.md#ru-pravo-samara-20261223t051207z) | pravo-samara | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:06](checks/2026-12.md#ru-pravo-samara-20261222t150609z) | pravo-samara | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:06](checks/2026-12.md#ru-pravo-samara-20261222t140622z) | pravo-samara | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:05](checks/2026-12.md#ru-pravo-samara-20261222t130554z) | pravo-samara | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:56](checks/2026-11.md#ru-pravo-samara-20261129t055638z) | pravo-samara | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 06:02](checks/2026-11.md#ru-pravo-samara-20261128t060224z) | pravo-samara | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:51](checks/2026-11.md#ru-pravo-samara-20261127t055154z) | pravo-samara | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:57](checks/2026-11.md#ru-pravo-samara-20261126t055730z) | pravo-samara | 12 | 3 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-samara-law/compare/2833a77b65d6...82c36c8643cf) |
-| [2026-11-25 06:32](checks/2026-11.md#ru-pravo-samara-20261125t063249z) | pravo-samara | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 14:46](checks/2026-11.md#ru-pravo-samara-20261124t144629z) | pravo-samara | 12 | 9 | 0 | 0 | 0 (0) | changes found | [4](https://github.com/lexifina/russia-samara-law/compare/00d12865c74b...3f8eab4f82ef) |
 
 ## Check it yourself
 

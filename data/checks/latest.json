@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22T15:11:51Z",
+ "generated": "2026-12-26T21:16:09Z",
  "latest": {
   "pravo-samara|russia/samara/acts": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-samara-20261222T150609Z",
+   "check_id": "ru-pravo-samara-20261226T211049Z",
    "commits": null,
    "corpus": "russia/samara/acts",
    "error": "RuntimeError: russia-samara-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-22T15:06:10Z",
+   "finished": "2026-12-26T21:10:51Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-samara",
-   "started": "2026-12-22T15:06:09Z",
+   "started": "2026-12-26T21:10:49Z",
    "unexplained": 0,
    "verify": null
   }
